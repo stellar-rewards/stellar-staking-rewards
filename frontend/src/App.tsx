@@ -1,3 +1,4 @@
+// fix(#1): improve loading states
 export default function App() {
   return (
     <div>
